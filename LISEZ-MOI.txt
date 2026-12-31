@@ -1,0 +1,15 @@
+KPAKPATO - niveau 1 (Godot 4.5)
+
+1. Installe Godot 4.5 (version standard) : https://godotengine.org/download
+2. Décompresse ce zip.
+3. Dans Godot : Importer > choisis le fichier project.godot > Importer et modifier.
+4. Attends la fin de l'importation, puis appuie sur F5.
+
+Jouer : clic (ou toucher) sur le sol pour marcher, sur un voisin pour lui parler.
+« C'est toi ! » emmène tout le monde chez le suspect. 7 questions au maximum.
+
+Modifier :
+  scripts/main.gd       nom du joueur, caméra, déroulement
+  scripts/rumeur.gd     texte de la rumeur, rôles, nombre de questions
+  scripts/grille.gd     plan des maisons et obstacles
+  scripts/interface.gd  bulles et boutons
